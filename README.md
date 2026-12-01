@@ -225,6 +225,28 @@ Google Drawing Link: https://docs.google.com/drawings/d/1q0GJiuTV7HxDcDbSFntUiws
 - I prepared the structure for my final project.
 
 
+
+
+## W10
+
+### Activity 1
+
+I updated my breakdown drawing from last week to include the item rarity system. I added an enum called ItemRarity with three categories: Common, Uncommon, and Rare. Each kickable item can have its own rarity, which can be assigned in the Inspector. The GameController checks the rarity of each kicked item, updates the corresponding points, and sends the updated points to the HUD.
+
+Google Drawing Link: https://docs.google.com/drawings/d/1q0GJiuTV7HxDcDbSFntUiwsu2g5rPcAsikqpb046tMw/edit?usp=sharing
+
+
+
+### Activity 2
+
+1. Added an ItemRarity enum with three categories: Common, Uncommon, and Rare.
+2. Updated the Kickable and GameController scripts to track points based on item rarity.
+3. Created three text elements in the HUD to display points for each rarity.
+4. Tested the scoring system and confirmed that the points and checklist updated correctly when items were kicked.
+5. Tested the countdown timer and confirmed that the player stopped moving when the time reached zero.
+Next Steps
+
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
